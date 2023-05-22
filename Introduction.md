@@ -1,0 +1,1 @@
+Quick guide to different procedures in Nintendo switch
