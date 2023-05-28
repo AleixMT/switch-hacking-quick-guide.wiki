@@ -9,3 +9,6 @@ Unpatched Switches are Switches that use an Nvidia Tegra chip that has a vulnera
 
 ### Patched switches
 Patched Switches are Switches produced after the October of 2019 that have a "battery revision". These switches are not vulnerable. To hack them, we need to but a specialized chip such as PicoFly and install it into our console. Usually this involves soldering and other specialized tasks. Usually you will need to hire a professional to do so, and the overall price can be twice the price of the Nintendo Switch. All Lite and OLED versions of the Switch are patched. Almost all the Nintendo Switch V1 are unpatched. Only the Nintendo Switch V1 produced after this date are patched.
+
+## Check if it is hackable
+Introduce the Serial Number of your console in (this page)[https://ismyswitchpatched.com/] to know for sure if your Switch is patched or not. 
