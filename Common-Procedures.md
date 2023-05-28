@@ -1,0 +1,1 @@
+These pages explain common procedures that you may use on the daily live of your modded Switch. You may even use them while trying to mod it.
