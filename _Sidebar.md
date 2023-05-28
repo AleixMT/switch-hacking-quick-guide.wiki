@@ -10,5 +10,5 @@
 [Goals]: https://github.com/AleixMT/switch-hacking-quick-guide/wiki/Goals
 [First steps]: https://github.com/AleixMT/switch-hacking-quick-guide/wiki/First-steps
 [Can my Nintendo Switch be hacked?]: https://github.com/AleixMT/switch-hacking-quick-guide/wiki/Can-my-Nintendo-Switch-be-hacked
-[Hack Nintendo Switch No Mariko]: https://github.com/AleixMT/switch-hacking-quick-guide/wiki/Hack-Nintendo-Switch-No-Mariko
-[Materials]: https://github.com/AleixMT/switch-hacking-quick-guide/wiki/Materials
+[How to hack Nintendo Switch No Mariko]: https://github.com/AleixMT/switch-hacking-quick-guide/wiki/Hack-Nintendo-Switch-No-Mariko
+[Materials needed to hack your Nintendo Switch unpatched]: https://github.com/AleixMT/switch-hacking-quick-guide/wiki/Materials
