@@ -1,1 +1,3 @@
-Quick guide to different procedures in Nintendo switch
+This is a quick guide for the modding of the Nintendo Switch.
+
+This guide expects to be an entrypoint both for newbies in the world of Switch hacking and people who already has its Switch modded but want to take more advantage of it more and get more unofficial features. It can also be used to write down a complex procedure so you do not need to remember it exactly or look it up (again) on the Internet.
