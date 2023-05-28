@@ -8,7 +8,7 @@
 
 
 #### Recommended materials needed to hack an unpatched Switch:
-- SD card 1000 GB
+- [SD card 1000 GB](https://amzn.to/3IJLGIa)
 - Switch unpatched
 - PC running Windows
 - An RCM jig
